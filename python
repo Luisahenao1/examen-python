@@ -1,0 +1,38 @@
+#Creando lista aprendices 
+
+registroAprendices=0
+listaAprendices=[]
+
+while registroAprendices != 5:
+    print("Bienvenidos a Satrack")
+    print("***************************")
+
+    print("1.Digita 1 para registrar un aprendiz: ")
+    print("2.Digita 2 para ver todos los aprendices de la empresa: ")
+    print("3.Digita 3 para calcular la cantidad total de aprendices:")
+    
+    registroAprendices=int(input("\nDigita la opción:"))
+
+    if registroAprendices == 1:
+        print("Registra un nuevo aprendiz: \n")
+
+        diccionarioAprendices={}
+
+        diccionarioAprendices["id"]=int(input("🆔Ingrese el id del aprendiz:"))
+        diccionarioAprendices["nombres"]=input("🚻Ingrese el nombre del aprendiz:")
+        diccionarioAprendices["edad"]=int(input("Ingrese la edad del aprendiz:"))
+        diccionarioAprendices["telefono"]=int(input("#️⃣Ingrese el telefono del aprendiz:"))
+
+        listaAprendices.append(diccionarioAprendices)
+
+        print("Revisaremos que el aprendiz quede registrado con exito ☺️ /n")
+
+    elif registroAprendices == 2:
+        print("📄Revisar registro de aprendices: \n")
+        print(listaAprendices)
+        
+    elif registroAprendices == 3:
+        print("🟰Cantidad de aprendices registrados: \n")
+    else:
+        print("😣Esa opción no nos lleva a ningun lado, intentalo de nuevo... \n")    
+    
